@@ -1,0 +1,5 @@
+interval_start,market_region,price_per_mwh,load_mw,generation_mw,import_limit_mw,export_limit_mw
+2026-07-01T00:00:00Z,ON,87.5,14450,13800,850,600
+2026-07-01T00:05:00Z,ON,91.2,14510,13940,850,600
+2026-07-01T00:10:00Z,ON,,14520,13910,850,600
+2026-07-01T00:15:00Z,ON,105.0,14600,14025,850,600
